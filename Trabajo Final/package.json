@@ -1,0 +1,19 @@
+{
+  "name": "trabajo-final",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "test": "npm run build && node dist/pruebas/probarGestor.js && node dist/pruebas/probarValidacionesYBusqueda.js && node dist/pruebas/probarRelaciones.js && node dist/pruebas/probarRepositorio.js && node dist/pruebas/probarFunciones.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
+  }
+}
