@@ -1,0 +1,74 @@
+[
+    {
+        "id": "25b70cc8-21a0-4d13-8e50-8259acd0f7dd",
+        "titulo": "Estudiar TypeScript",
+        "descripcion": "",
+        "estado": 1,
+        "dificultad": 1,
+        "prioridad": 2,
+        "creacion": "2026-12-11T19:21:03.219Z",
+        "ultimaEdicion": "2026-12-11T19:21:03.219Z",
+        "vencimiento": null,
+        "relacionadasCon": []
+    },
+    {
+        "id": "7b9864d1-e869-4750-b9b8-93dedf9e1600",
+        "titulo": "TE AMO",
+        "descripcion": "",
+        "estado": 3,
+        "dificultad": 3,
+        "prioridad": 2,
+        "creacion": "2026-12-12T01:04:50.947Z",
+        "ultimaEdicion": "2026-12-12T01:04:50.947Z",
+        "vencimiento": null,
+        "relacionadasCon": []
+    },
+    {
+        "id": "c1883ddf-b075-4340-a2a4-caa4f58cbcad",
+        "titulo": "A",
+        "descripcion": "",
+        "estado": 2,
+        "dificultad": 2,
+        "prioridad": 2,
+        "creacion": "2026-12-12T01:07:35.126Z",
+        "ultimaEdicion": "2026-12-12T01:07:35.126Z",
+        "vencimiento": null,
+        "relacionadasCon": []
+    },
+    {
+        "id": "744a9fa2-9a99-4851-ae78-162800e84976",
+        "titulo": "Z",
+        "descripcion": "",
+        "estado": 2,
+        "dificultad": 2,
+        "prioridad": 2,
+        "creacion": "2026-12-12T01:08:16.772Z",
+        "ultimaEdicion": "2026-12-12T01:08:16.772Z",
+        "vencimiento": null,
+        "relacionadasCon": []
+    },
+    {
+        "id": "2224b5c3-6aa8-4f08-8da2-9e317740bf9e",
+        "titulo": "P",
+        "descripcion": "",
+        "estado": 3,
+        "dificultad": 3,
+        "prioridad": 2,
+        "creacion": "2026-12-12T01:08:24.527Z",
+        "ultimaEdicion": "2026-12-12T01:08:24.527Z",
+        "vencimiento": null,
+        "relacionadasCon": []
+    },
+    {
+        "id": "5bed27ca-5432-46ab-8464-99b3835871f1",
+        "titulo": "3",
+        "descripcion": "",
+        "estado": 3,
+        "dificultad": 3,
+        "prioridad": 2,
+        "creacion": "2026-12-12T01:09:19.343Z",
+        "ultimaEdicion": "2026-12-12T01:09:19.343Z",
+        "vencimiento": null,
+        "relacionadasCon": []
+    }
+]
